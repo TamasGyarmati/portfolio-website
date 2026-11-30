@@ -56,6 +56,18 @@ import Tag from "primevue/tag";
                             </div>
                         </div>
                         <div class="stack-row">
+                            <span>AI-Assisted Development</span>
+                            <div class="ai-assisted-development">
+                                <Tag class="tag claude-code" value="Claude Code" />
+                                <Tag class="tag cursor" value="Cursor" />
+                                <Tag class="tag mcp" value="MCP" />
+                                <Tag
+                                    class="tag agentic"
+                                    value="Agentic workflows (subagents, skills, hooks, plugins)"
+                                />
+                            </div>
+                        </div>
+                        <div class="stack-row">
                             <span>Tools & Technologies</span>
                             <div class="tools-technologies">
                                 <Tag class="tag azure" value="Azure DevOps" />
@@ -200,6 +212,30 @@ import Tag from "primevue/tag";
     border-color: rgba(37, 129, 255, 0.25);
 }
 
+::v-deep(.claude-code) {
+    background-color: rgba(217, 119, 87, 0.1);
+    color: #e8957a;
+    border-color: rgba(217, 119, 87, 0.25);
+}
+
+::v-deep(.cursor) {
+    background-color: rgba(200, 200, 200, 0.1);
+    color: #d4d4d4;
+    border-color: rgba(200, 200, 200, 0.25);
+}
+
+::v-deep(.mcp) {
+    background-color: rgba(20, 184, 166, 0.1);
+    color: #4fd1c5;
+    border-color: rgba(20, 184, 166, 0.25);
+}
+
+::v-deep(.agentic) {
+    background-color: rgba(139, 92, 246, 0.1);
+    color: #a78bfa;
+    border-color: rgba(139, 92, 246, 0.25);
+}
+
 .container {
     margin: 0 auto;
     max-width: 70rem;
@@ -222,7 +258,8 @@ import Tag from "primevue/tag";
 .programming-languages,
 .web-development,
 .database,
-.tools-technologies {
+.tools-technologies,
+.ai-assisted-development {
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
@@ -241,6 +278,10 @@ import Tag from "primevue/tag";
 
 .tag:hover {
     transform: scale(1.05);
+}
+
+.tag.agentic:hover {
+    transform: scale(1.015);
 }
 
 .main > h1 {
@@ -265,7 +306,8 @@ import Tag from "primevue/tag";
     .programming-languages,
     .web-development,
     .database,
-    .tools-technologies {
+    .tools-technologies,
+    .ai-assisted-development {
         justify-content: flex-start;
         gap: 8px;
     }

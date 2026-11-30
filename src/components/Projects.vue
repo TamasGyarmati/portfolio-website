@@ -258,7 +258,7 @@ import Tag from "primevue/tag";
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: clamp(2rem, 5vw, 4rem);
+    gap: 20px;
 }
 .myHeader {
     text-align: center;
@@ -483,6 +483,10 @@ import Tag from "primevue/tag";
 }
 
 @media (max-width: 768px) {
+    .projects {
+        gap: 15px;
+    }
+
     .container {
         padding: 0 10px;
         gap: 30px;

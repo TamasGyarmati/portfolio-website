@@ -36,6 +36,9 @@
     width: 100%;
     font-size: clamp(16px, 2.5vw, 20px);
 }
+.container p {
+    margin-top: 0;
+}
 @media (max-width: 768px) {
     .container {
         max-width: 90%;
