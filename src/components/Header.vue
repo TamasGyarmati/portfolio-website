@@ -1,7 +1,7 @@
 <template>
     <div class="title-group">
         <h1 class="myHeader typewriter">Tamas Gyarmati</h1>
-        <h1 class="myHeaderType">Computer Science Engineering student</h1>
+        <h1 class="myHeaderType">Software Developer</h1>
     </div>
     <div class="subclass">
         <h2>

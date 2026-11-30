@@ -4,9 +4,9 @@
 <template>
     <div class="container">
         <p>
-            Computer Science Engineering Student with
-            professional experience as a
-            Software Developer Intern at
+            Software Developer with
+            professional experience from my
+            internship at
             Bosch, primarily working with
             C# / ASP.NET Core, Vue.js, xUnit 
             for integration testing,
