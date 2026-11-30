@@ -4,7 +4,7 @@ import CardItem from './Card.vue'
 const cards = [
   {
     mainTitle: "Experience",
-    title: "Software Developer, Internship (2025 June - 2026 March)",
+    title: "Software Developer Intern (Jun 2025 – Mar 2026)",
     location: "Robert Bosch Kft., Budapest",
     content: [
       "Refactored and optimized legacy code in active .NET projects to improve performance and maintainability",
@@ -16,12 +16,12 @@ const cards = [
   },
   {
     mainTitle: "Studies",
-    title: "Bsc, Computer Science Engineering (2023 Sept - 2027 Jan)",
+    title: "BSc, Computer Science Engineering (Sep 2023 – Jan 2027)",
     location: "Obuda University, Budapest",
     content: [
       "Currently in my last semester, specializing in Software Design and Development",
-      "Developed applications using C#/.NET, object-oriented programming, databases and  web technologies.",
-      "Experienced in building clean, maintainable backend solutions using both vertical and horizontal architectures and design patterns",
+      "Developed applications using C#/.NET, object-oriented programming, databases and web technologies",
+      "Experienced in building clean, maintainable backend solutions using layered architectures and design patterns",
       "Proficient in unit and integration testing to ensure software quality and reliability"
     ]
   }

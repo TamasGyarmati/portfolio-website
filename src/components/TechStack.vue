@@ -78,6 +78,7 @@ import Tag from "primevue/tag";
                                     class="tag postman-bruno"
                                     value="Postman, Bruno"
                                 />
+                                <Tag class="tag testing" value="xUnit, NUnit" />
                                 <Tag
                                     class="tag agile-scrum"
                                     value="Agile, Scrum"
@@ -210,6 +211,12 @@ import Tag from "primevue/tag";
     background-color: rgba(37, 129, 255, 0.1);
     color: #65a4ff;
     border-color: rgba(37, 129, 255, 0.25);
+}
+
+::v-deep(.testing) {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: #34d399;
+    border-color: rgba(16, 185, 129, 0.25);
 }
 
 ::v-deep(.claude-code) {

@@ -4,10 +4,10 @@
 <template>
     <div class="container">
         <p>
-            Computer Engineering Student  with
+            Computer Science Engineering Student with
             professional experience as a
             Software Developer Intern at
-            Bosch, primarly working with
+            Bosch, primarily working with
             C# / ASP.NET Core, Vue.js, xUnit 
             for integration testing,
             API test automation
