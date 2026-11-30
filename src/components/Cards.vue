@@ -16,11 +16,11 @@ const cards = [
   },
   {
     mainTitle: "Studies",
-    title: "Bsc, Computer Science Engineering (2023 Sept - 2027 Jan [expected])",
+    title: "Bsc, Computer Science Engineering (2023 Sept - 2027 Jan)",
     location: "Obuda University, Budapest",
     content: [
-      "Currently in my 7th semester, specializing in Software Design and Development",
-      "Developed applications using C#/.NET, object-oriented programming, databases, web technologies, algorithms and data structures",
+      "Currently in my last semester, specializing in Software Design and Development",
+      "Developed applications using C#/.NET, object-oriented programming, databases and  web technologies.",
       "Experienced in building clean, maintainable backend solutions using both vertical and horizontal architectures and design patterns",
       "Proficient in unit and integration testing to ensure software quality and reliability"
     ]
