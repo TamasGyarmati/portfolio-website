@@ -60,7 +60,6 @@ import Tag from "primevue/tag";
                             <div class="ai-assisted-development">
                                 <Tag class="tag claude-code" value="Claude Code" />
                                 <Tag class="tag cursor" value="Cursor" />
-                                <Tag class="tag mcp" value="MCP" />
                                 <Tag
                                     class="tag agentic"
                                     value="Agentic workflows (custom skills, subagents, MCP)"
