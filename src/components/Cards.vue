@@ -16,7 +16,7 @@ const cards = [
   },
   {
     mainTitle: "Studies",
-    title: "BSc, Computer Science Engineering (Sep 2023 – Jan 2027)",
+    title: "BSc, Computer Science Engineering (Sep 2023 – Feb 2027)",
     location: "Obuda University, Budapest",
     content: [
       "Currently in my last semester, specializing in Software Design and Development",
