@@ -19,10 +19,11 @@ const cards = [
     title: "BSc, Computer Science Engineering (Sep 2023 – Feb 2027)",
     location: "Obuda University, Budapest",
     content: [
-      "Currently in my last semester, specializing in Software Design and Development",
-      "Developed applications using C#/.NET, object-oriented programming, databases and web technologies",
-      "Experienced in building clean, maintainable backend solutions using layered architectures and design patterns",
-      "Proficient in unit and integration testing to ensure software quality and reliability"
+      "Final-semester student specializing in Software Design and Development, with a focus on full-stack .NET and Angular",
+      { label: "Specialization", text: "backend and frontend development, modern software technologies, large-scale systems, parallel and distributed programming" },
+      { label: "Software development", text: "C#, data structures and algorithms, databases, design patterns, software architecture, .NET MAUI, ASP.NET Core" },
+      { label: "Networks and systems", text: "TCP/IP, Cisco Packet Tracer, Windows and Linux servers, Active Directory, IT security, firewalls, computer architecture" },
+      { label: "AI", text: "data preparation, machine learning, neural networks and model training in Python" }
     ]
   }
 ]

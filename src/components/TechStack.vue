@@ -63,7 +63,7 @@ import Tag from "primevue/tag";
                                 <Tag class="tag mcp" value="MCP" />
                                 <Tag
                                     class="tag agentic"
-                                    value="Agentic workflows (subagents, skills, hooks, plugins)"
+                                    value="Agentic workflows (custom skills, subagents, MCP)"
                                 />
                             </div>
                         </div>

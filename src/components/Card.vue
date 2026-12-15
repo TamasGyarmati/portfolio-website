@@ -21,7 +21,10 @@ import Card from 'primevue/card';
             </template>
             <template #content>
                 <ul class="uniList">
-                    <li v-for="(item, index) in content" :key="index">{{ item }}</li>
+                    <li v-for="(item, index) in content" :key="index">
+                        <template v-if="item.label"><strong>{{ item.label }}:</strong> {{ item.text }}</template>
+                        <template v-else>{{ item }}</template>
+                    </li>
                 </ul>
             </template>
         </Card>
