@@ -7,7 +7,8 @@ const cards = [
     title: "Software Developer Intern (Jun 2025 – Mar 2026)",
     location: "Robert Bosch Kft., Budapest",
     content: [
-      "Refactored and optimized legacy code in active .NET projects to improve performance and maintainability",
+      "Worked in an agile enterprise team: regular team meetings, sprint planning and code reviews",
+      "Refactored and optimized legacy code in active C# / .NET projects to improve performance and maintainability",
       "Implemented unit and integration tests using xUnit, following Test-Driven Development (TDD) practices",
       "Used Git for version control and Azure DevOps for agile task management",
       "Developed automated E2E API tests using Bruno to validate API workflows and endpoints",
